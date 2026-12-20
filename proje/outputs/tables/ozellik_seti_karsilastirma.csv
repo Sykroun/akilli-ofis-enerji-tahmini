@@ -1,0 +1,7 @@
+,tscv_MAE,tscv_MAE,tscv_MAE,val_MAE,val_MAE,val_MAE
+ozellik_seti,A_takvim_gecmis,B_takvim_gecmis_hava,C_B_arti_ayni_gun_hava,A_takvim_gecmis,B_takvim_gecmis_hava,C_B_arti_ayni_gun_hava
+model,,,,,,
+ElasticNet,3.348,3.431,3.277,3.023,2.974,2.547
+HistGradientBoosting,3.229,3.631,3.686,2.75,2.829,2.901
+RandomForest,3.306,3.494,3.5,2.936,3.037,3.042
+Ridge,3.348,3.423,3.246,3.021,2.985,2.543

@@ -1,0 +1,15 @@
+model,ozellik_seti,en_iyi_hiperparametre,egitim_suresi_s,val_MAE,val_RMSE,val_WAPE_%,val_bias,val_MAE_yuksek,val_bias_yuksek,tscv_MAE,val_iyilesme_%
+Ridge,C_B_arti_ayni_gun_hava,"{""alpha"": 10}",0.0028,2.543,3.328,18.7,0.833,5.318,-5.318,3.246,7.5
+ElasticNet,C_B_arti_ayni_gun_hava,"{""alpha"": 0.1, ""l1_ratio"": 0.2}",0.0029,2.547,3.368,18.7,0.868,5.265,-5.265,3.277,7.4
+HistGradientBoosting,A_takvim_gecmis,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""max_iter"": 200, ""l2_regularization"": 1.0}",0.0299,2.75,3.367,20.2,0.538,5.93,-5.93,3.229,0.0
+Naive_gecen_hafta (lag_7),-,-,0.0,2.751,3.495,20.2,0.149,4.973,-4.973,4.002,0.0
+HistGradientBoosting,B_takvim_gecmis_hava,"{""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_leaf"": 10, ""max_iter"": 200, ""l2_regularization"": 1.0}",0.0392,2.829,3.474,20.8,-0.383,5.926,-5.926,3.631,-2.9
+HistGradientBoosting,C_B_arti_ayni_gun_hava,"{""learning_rate"": 0.03, ""max_depth"": 2, ""min_samples_leaf"": 10, ""max_iter"": 200, ""l2_regularization"": 1.0}",0.0399,2.901,3.581,21.3,0.182,6.351,-6.351,3.686,-5.5
+RandomForest,A_takvim_gecmis,"{""n_estimators"": 300, ""max_depth"": 3, ""min_samples_leaf"": 3, ""max_features"": 0.5}",0.1478,2.936,3.524,21.5,0.438,6.75,-6.75,3.306,-6.8
+ElasticNet,B_takvim_gecmis_hava,"{""alpha"": 0.3, ""l1_ratio"": 0.2}",0.0028,2.974,3.667,21.8,0.923,6.461,-6.461,3.431,-8.1
+Ridge,B_takvim_gecmis_hava,"{""alpha"": 30}",0.0027,2.985,3.658,21.9,0.956,6.387,-6.387,3.423,-8.5
+Naive_dun (lag_1),-,-,0.0,2.991,4.427,21.9,0.21,6.02,-6.02,3.805,-8.7
+Ridge,A_takvim_gecmis,"{""alpha"": 100}",0.0027,3.021,3.667,22.2,0.747,6.787,-6.787,3.348,-9.8
+ElasticNet,A_takvim_gecmis,"{""alpha"": 0.3, ""l1_ratio"": 0.2}",0.0026,3.023,3.664,22.2,0.931,6.458,-6.458,3.348,-9.9
+RandomForest,B_takvim_gecmis_hava,"{""n_estimators"": 300, ""max_depth"": 3, ""min_samples_leaf"": 6, ""max_features"": 0.5}",0.1555,3.037,3.701,22.3,0.297,7.152,-7.152,3.494,-10.4
+RandomForest,C_B_arti_ayni_gun_hava,"{""n_estimators"": 300, ""max_depth"": 3, ""min_samples_leaf"": 6, ""max_features"": 0.5}",0.1527,3.042,3.696,22.3,0.334,7.161,-7.161,3.5,-10.6

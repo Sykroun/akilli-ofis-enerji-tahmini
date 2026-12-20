@@ -1,0 +1,9 @@
+model,ozellik_seti,test_MAE,test_RMSE,test_WAPE_%
+Ridge,A_takvim_gecmis,3.48,4.306,25.4
+ElasticNet,A_takvim_gecmis,3.543,4.351,25.9
+HistGradientBoosting,A_takvim_gecmis,3.915,4.743,28.6
+RandomForest,A_takvim_gecmis,3.665,4.5,26.8
+Ridge,B_takvim_gecmis_hava,3.852,4.614,28.2
+ElasticNet,B_takvim_gecmis_hava,3.829,4.609,28.0
+HistGradientBoosting,B_takvim_gecmis_hava,3.945,4.926,28.8
+RandomForest,B_takvim_gecmis_hava,4.039,4.64,29.5
